@@ -1,70 +1,123 @@
-# Getting Started with Create React App
+# 💻 Saksham Gupta | Personal Portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+### AI & Machine Learning Engineer in the Making
 
-## Available Scripts
+Welcome to my personal portfolio repository! This project showcases my technical skills, projects, and journey as a B.Tech student specializing in Artificial Intelligence and Machine Learning.
 
-In the project directory, you can run:
+I'm passionate about building intelligent applications, exploring machine learning and deep learning, and developing technology-driven solutions to real-world problems.
 
-### `npm start`
+## 🌐 Live Portfolio
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+**[Visit My Portfolio](https://sakshamengineer.github.io/portfolio/)**
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+> If your portfolio is deployed at a different URL, replace the link above with your actual deployment URL.
 
-### `npm test`
+## 👨‍💻 About Me
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- 🎓 B.Tech student specializing in Artificial Intelligence and Machine Learning.
+- 🤖 Interested in Machine Learning, Deep Learning, and Computer Vision.
+- 🧠 Building AI-powered applications using Python and modern ML frameworks.
+- ⚙️ Exploring model deployment, APIs, and end-to-end AI development.
+- 🚀 Continuously learning by building practical projects.
 
-### `npm run build`
+## 🛠️ Tech Stack
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+**Languages**
+- Python
+- JavaScript
+- SQL
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+**AI & Machine Learning**
+- Machine Learning
+- Deep Learning
+- Neural Networks
+- Computer Vision
+- PyTorch
+- TensorFlow
+- Scikit-learn
+- OpenCV
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+**Web Development & Tools**
+- React.js
+- HTML5
+- CSS3
+- Git
+- GitHub
 
-### `npm run eject`
+## 🚀 Featured Projects
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Here are some of the projects I've worked on:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+| Project | Description |
+|---|---|
+| FaceDetector | Face detection application using computer vision. |
+| VisionFX | Image processing application with visual effects and filters. |
+| AI Virtual Mouse | Touchless computer interaction using hand gestures. |
+| AI Virtual Painter | Gesture-based virtual drawing application. |
+| SatQueryAI | Vision-language assistant for analyzing remote-sensing imagery. |
+| Carbon-Zero | Sustainability-focused web project. |
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Explore more projects on my [GitHub profile](https://github.com/sakshamengineer).
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 🎯 Current Goals
 
-## Learn More
+- Strengthen my foundations in deep learning and neural networks.
+- Build practical projects using PyTorch and TensorFlow.
+- Explore Large Language Models and Retrieval-Augmented Generation.
+- Learn FastAPI, Docker, and cloud deployment.
+- Develop and deploy end-to-end AI/ML applications.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 📬 Connect With Me
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- **GitHub:** [@sakshamengineer](https://github.com/sakshamengineer)
+- **LinkedIn:** [Saksham Gupta](https://www.linkedin.com/in/sakshamgupta06/)
 
-### Code Splitting
+## 💻 Run Locally
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+To run this portfolio on your local machine:
 
-### Analyzing the Bundle Size
+1. Clone the repository:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+   ```bash
+   git clone https://github.com/sakshamengineer/portfolio.git
+   ```
 
-### Making a Progressive Web App
+2. Navigate to the project folder:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+   ```bash
+   cd portfolio
+   ```
 
-### Advanced Configuration
+3. Install the dependencies:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+   ```bash
+   npm install
+   ```
 
-### Deployment
+4. Start the development server:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+   ```bash
+   npm start
+   ```
 
-### `npm run build` fails to minify
+5. Open `http://localhost:3000` in your browser.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 📦 Build for Production
+
+Create an optimized production build using:
+
+```bash
+npm run build
+```
+
+The generated files will be available in the `build` directory.
+
+## ⭐ Support
+
+If you find my projects interesting, consider starring my repositories and connecting with me on LinkedIn.
+
+---
+
+**Designed and developed by Saksham Gupta**
+
+*Learning, building, and innovating with AI.*
