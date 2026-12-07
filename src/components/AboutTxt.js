@@ -8,7 +8,13 @@ export default function AboutTxt() {
             <div className='About-container'>
                 <div className='about-para'>
                     <p className='AboutAnimate'>
-                    Hello! I'm Saksham Gupta.i'm 19 years old, currently I'm pursuing Btech in Artificial Intelligence and Machine Learning from Dr Akhilesh Das Gupta Institute of professional studies , and I did my schooling from Govt Sarvodaya Bal vidyalaya,krishna nagar , Delhi -51 . I live in Kanti nagar Delhi-51.I am a passionate coder and have explored multiple programming languages and continuously enhance my skills in software development, algorithms, and problem-solving  I constantly explore new technologies and enhance my problem-solving skills. I enjoy working on innovative projects, learning about algorithms, and developing software solution. My interest in coding drives me to build innovative solutions and stay updated with the latest trends in technology. Always eager to learn and take on new challenges, I aim to make a meaningful impact in the tech world.
+I'm Saksham Gupta, a B.Tech student specializing in Artificial Intelligence and Machine Learning at Dr. Akhilesh Das Gupta Institute of Professional Studies.
+
+My journey in AI/ML revolves around understanding how intelligent systems work and turning that knowledge into practical applications. I've worked on projects involving Machine Learning, Deep Learning, Computer Vision, and IoT, using Python, PyTorch, TensorFlow, OpenCV, and other tools to bring ideas to life.
+
+I'm currently strengthening my expertise in neural networks and deep learning while exploring Vision-Language Models (VLMs), Generative AI, and AI application development. I enjoy experimenting with models, solving technical challenges, and building projects that combine research with real-world applications.
+
+**My goal:** To grow into an AI/ML Engineer who builds efficient, reliable, and impactful intelligent systems.
                     </p>
                     <div style={{display:'flex',gap:'10%'}}>
                     <Link className='Aboutbtn' to="/skills"><button> Skills</button></Link>

@@ -12,24 +12,25 @@ export default function Text() {
                     <h2 className='bottom-animate'>And I'm a
                         <TypeAnimation
                             sequence={[
-                                " Frontend Developer", 1500,
-                                " Coder", 1500,
-                                " AIML Enthusiast", 1500,
-                                " AI Vision Developer", 1500 
+                                " AI & Machine Learning Engineer", 1500,
+                                " Deep Learning Enthusiast", 1500,
+                                " Computer Vision Developer", 1500,
+                                " AI Systems Builder", 1500 ,
+                                " Python & PyTorch Developer",1500,
                             ]}
                             wrapper="span"
-                            speed={40}
+                            speed={140}
                             repeat={Infinity}
                         /></h2>
                 </div>
-                <p className='side2-animate'>Passionate frontend developer and BTech 2nd-year student, eager to craft visually stunning and user-friendly web experiences. Exploring HTML, CSS, JavaScript, and modern frameworks to build interactive and responsive designs. Constantly learning and growing in the world of web development!"</p>
+                <p className='side2-animate'>I'm Saksham Gupta, an aspiring AI & Machine Learning Engineer pursuing B.Tech in Artificial Intelligence and Machine Learning. I build practical AI solutions using Machine Learning, Deep Learning, Computer Vision, and Python, turning ideas into working applications. I'm passionate about experimenting with neural networks, exploring emerging AI technologies, and developing intelligent systems that solve real-world problems.</p>
                 <div className="contact-links">
                     <a className="links" style={{'--i' : 6}} href='https://www.facebook.com/profile.php?id=100089469668800'  target="_blank" rel='noreferrer'><i className='bx bxl-facebook' style={{color:'#06dee9'}}  ></i></a>
                     <a className="links" style={{'--i' : 7}} href='https://github.com/sakshamengineer/'  target="_blank" rel='noreferrer'><i className='bx bxl-github' style={{color:'#1ee5f0ff'}}  ></i></a>
                     <a className="links" style={{'--i' : 8}} href='https://www.instagram.com/sakshamgupta9969/'  target="_blank" rel='noreferrer'><i className='bx bxl-instagram' style={{color:'#06dee9'}} ></i></a>
                     <a className="links" style={{'--i' : 9}} href='https://www.linkedin.com/in/saksham-gupta-80b952323/'  target="_blank" rel='noreferrer'><i className='bx bxl-linkedin' style={{color:'#06dee9'}} ></i></a>
                 </div>
-                <a href="https://drive.google.com/file/d/1UW0vQuOH7PKDiM9Zs3wY5H7ePoU_6Lcw/view?usp=sharing"  target="_blank" className='animate-btn' rel="noreferrer"><button>Download CV</button></a>
+                <a href="https://drive.google.com/file/d/1pPkm0YYafy4jqBn3G-cGta-sR14dkUky/view?usp=sharing"  target="_blank" className='animate-btn' rel="noreferrer"><button>Download CV</button></a>
             </div>
             <div className="right">
                 <img src={myimg} alt="my img" />

@@ -1,70 +1,185 @@
-import React from 'react'
+
+import React from "react";
+import "./Skillsbody.css";
+
+const skillGroups = [
+    {
+        number: "01",
+        title: "AI & Machine Learning",
+        description: "Building and evaluating intelligent models.",
+        skills: [
+            "Machine Learning",
+            "Deep Learning",
+            "ANN",
+            "CNN",
+            "RNN",
+            "LSTM & GRU",
+            "Scikit-learn",
+            "Model Evaluation",
+        ],
+    },
+    {
+        number: "02",
+        title: "Deep Learning Frameworks",
+        description: "Training neural networks and deep learning models.",
+        skills: [
+            "PyTorch",
+            "TensorFlow",
+            "Keras",
+            "NumPy",
+            "Pandas",
+        ],
+    },
+    {
+        number: "03",
+        title: "Computer Vision & GenAI",
+        description: "Developing vision-based and multimodal AI applications.",
+        skills: [
+            "OpenCV",
+            "MediaPipe",
+            "Vision-Language Models",
+            "Hugging Face",
+            "Image Processing",
+            "Visual Question Answering",
+        ],
+    },
+    {
+        number: "04",
+        title: "Programming & Databases",
+        description: "Writing code and working with structured data.",
+        skills: [
+            "Python",
+            "SQL",
+            "MySQL",
+            "Oracle SQL",
+            "JavaScript",
+            "HTML & CSS",
+        ],
+    },
+    {
+        number: "05",
+        title: "Backend & Deployment",
+        description: "Turning models into usable applications.",
+        skills: [
+            "Flask",
+            "FastAPI",
+            "Streamlit",
+            "REST APIs",
+            "Git",
+            "GitHub",
+            "Docker",
+            "Linux",
+        ],
+    },
+    {
+        number: "06",
+        title: "Data Analysis & Visualization",
+        description: "Exploring data and communicating insights.",
+        skills: [
+            "Matplotlib",
+            "Seaborn",
+            "Exploratory Data Analysis",
+            "Data Preprocessing",
+            "Feature Engineering",
+        ],
+    },
+];
+
+const strengths = [
+    {
+        symbol: "⌘",
+        title: "Problem Solving",
+        text: "Breaking complex problems into manageable steps.",
+    },
+    {
+        symbol: "⌁",
+        title: "Analytical Thinking",
+        text: "Using data and experimentation to make decisions.",
+    },
+    {
+        symbol: "↗",
+        title: "Continuous Learning",
+        text: "Exploring new techniques and improving my skills.",
+    },
+    {
+        symbol: "◎",
+        title: "Team Collaboration",
+        text: "Sharing ideas and building projects together.",
+    },
+];
+
+function SkillCard({ group }) {
+    return (
+        <article className="tech-skill-card">
+            <div className="tech-card-top">
+                <span className="tech-card-number">{group.number}</span>
+                <span className="tech-card-mark">✳</span>
+            </div>
+
+            <h3>{group.title}</h3>
+            <p className="tech-card-description">{group.description}</p>
+
+            <div className="tech-skill-list">
+                {group.skills.map((skill) => (
+                    <span className="tech-skill-chip" key={skill}>
+                        {skill}
+                    </span>
+                ))}
+            </div>
+        </article>
+    );
+}
 
 export default function Skillsbody() {
-    function Skillbar(props) {
-        return (
-            <>
-                <div className='stype'>
-                    <div className="progress-container">
-                        <svg className="progress-circle" width="100" height="100">
-                            <circle className="background-circle" cx="50" cy="50" r="80"></circle>
-                            <circle style={{ '--k': props.percentage }} className="progress-bar" cx="50" cy="50" r="40"></circle>
-                        </svg>
-                        <div className="progress-text">{props.percentage}%</div>
-                    </div>
-                    <p className='skillpara2'>{props.Skilltxt}</p>
-                </div>
-            </>
-        )
-    }
-
-    function Tskills(props) {
-        return (
-            <>
-                <div className="skill">
-                    <p className='skillpara'>{props.language}</p>
-                    <div className="pnbar">
-                        <div className="outerbar">
-                            <div style={{ '--j': props.percentage }} className="innerbar"></div>
-                        </div>
-                        <p className='skillpara1'>{props.percentage}</p>
-                    </div>
-                </div>
-            </>
-        )
-    }
-
     return (
-        <div className='skillbody'>
-            <h1>My Skills</h1>
-            <div className="SkillCard">
-            <div className='skill-container'>
-                <div className='Tskills'>
-                    <h3 style={{textAlign:"center"}}>Technical Skills :</h3>
-                    <div className="skills">
-                        <Tskills language="HTML" percentage="100%"/>
-                        <Tskills language="CSS" percentage="90%"/>
-                        <Tskills language="JavaScript" percentage="90%"/>
-                        <Tskills language="ReactJs" percentage="70%"/>
-                        <Tskills language="C" percentage="94%"/>
-                        <Tskills language="JAVA" percentage="95%"/>
-                        <Tskills language="PYTHON" percentage="85%"/>
-                        <Tskills language="Opencv" percentage="90%"/>
-                        <Tskills language="SQL" percentage="80%"/>
-                        <Tskills language="MONGODB" percentage="70%"/>
-                    </div>
+        <section className="skills-section" id="skills">
+            <div className="skills-wrapper">
+                <header className="skills-header">
+                    <span className="skills-eyebrow">
+                        WHAT I WORK WITH
+                    </span>
+
+                    <h2>
+                        My <span>Technical Arsenal</span>
+                    </h2>
+
+                    <p>
+                        Technologies, frameworks, and tools I use to
+                        explore AI, build intelligent applications, and
+                        turn ideas into working projects.
+                    </p>
+                </header>
+
+                <div className="tech-skills-grid">
+                    {skillGroups.map((group) => (
+                        <SkillCard key={group.number} group={group} />
+                    ))}
                 </div>
-                <div className='Pskills'>
-                    <h3>Professional Skills</h3>
-                    <div className="pskills">
-                        {<Skillbar percentage="88" Skilltxt="Creativity" />}
-                        {<Skillbar percentage="75" Skilltxt="Problem Solving" />}
-                        {<Skillbar percentage="80" Skilltxt="Communication" />}
-                        {<Skillbar percentage="70" Skilltxt="TeamWork" />}
+
+                <div className="strengths-section">
+                    <div className="strengths-heading">
+                        <span className="skills-eyebrow">
+                            BEYOND THE CODE
+                        </span>
+                        <h2>How I <span>Work</span></h2>
+                    </div>
+
+                    <div className="strengths-grid">
+                        {strengths.map((strength) => (
+                            <article
+                                className="strength-card"
+                                key={strength.title}
+                            >
+                                <span className="strength-symbol">
+                                    {strength.symbol}
+                                </span>
+                                <h3>{strength.title}</h3>
+                                <p>{strength.text}</p>
+                            </article>
+                        ))}
                     </div>
                 </div>
             </div>
-            </div>
-        </div>
-    )
+        </section>
+    );
 }
